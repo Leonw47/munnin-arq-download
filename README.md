@@ -6,19 +6,27 @@ Programa de modelagem de arquitetura (BIM) em português, para Windows e Linux. 
 
 ![Sala da casa de exemplo em foto realista feita no programa](imagens/foto-sala.jpg)
 
-## Baixar a versão 0.1.3
+## Baixar
 
-| Seu computador | Arquivo | Tamanho |
-|---|---|---|
-| **Windows 10 ou 11** (64 bits) | [MunninArq-Setup-0.1.3.exe](https://github.com/Leonw47/munnin-arq-download/releases/download/v0.1.3/MunninArq-Setup-0.1.3.exe) | 259 MB |
-| **Ubuntu, Linux Mint ou Debian** (64 bits) | [MunninArq-0.1.3.deb](https://github.com/Leonw47/munnin-arq-download/releases/download/v0.1.3/MunninArq-0.1.3.deb) | 239 MB |
-| **Outros Linux** (64 bits) | [MunninArq-0.1.3.AppImage](https://github.com/Leonw47/munnin-arq-download/releases/download/v0.1.3/MunninArq-0.1.3.AppImage) | 260 MB |
+| Seu computador | Versão | Arquivo | Tamanho |
+|---|---|---|---|
+| **Windows 10 ou 11** (64 bits) | 0.1.4 | [MunninArq-Setup-0.1.4.exe](https://github.com/Leonw47/munnin-arq-download/releases/download/v0.1.4/MunninArq-Setup-0.1.4.exe) | 260 MB |
+| **Ubuntu, Linux Mint ou Debian** (64 bits) | 0.1.3 | [MunninArq-0.1.3.deb](https://github.com/Leonw47/munnin-arq-download/releases/download/v0.1.3/MunninArq-0.1.3.deb) | 239 MB |
+| **Outros Linux** (64 bits) | 0.1.3 | [MunninArq-0.1.3.AppImage](https://github.com/Leonw47/munnin-arq-download/releases/download/v0.1.3/MunninArq-0.1.3.AppImage) | 260 MB |
 
-O programa não pede conta e não envia seus projetos pela internet.
+O programa não pede conta e não envia seus projetos pela internet. Por enquanto, as novidades saem só para Windows.
+
+**Novo na 0.1.4 (Windows):**
+
+- Barra de carregamento: a vista realista e os projetos grandes em 3D só aparecem quando estão prontos para mexer.
+- Modo econômico automático em computadores com até 16 GB de memória. Dá para mudar em Gerenciar › Opções.
+- Nomes, painéis e ordem dos botões seguem o Revit em português.
+
+Para atualizar, instale por cima da versão antiga.
 
 ## Instalar
 
-**Windows:** abra o arquivo baixado e siga o assistente. O instalador ainda não tem assinatura digital, então o Windows pode mostrar uma tela azul de aviso. Se você baixou desta página, clique em **Mais informações** e depois em **Executar assim mesmo**.
+**Windows:** abra o arquivo baixado e siga o assistente. Ele cria um atalho na área de trabalho e no menu Iniciar. O instalador ainda não tem assinatura digital, então o Windows pode mostrar uma tela azul de aviso. Se você baixou desta página, clique em **Mais informações** e depois em **Executar assim mesmo**.
 
 **Ubuntu, Mint e Debian:** abra o `.deb` com dois cliques e clique em instalar. Pelo terminal, na pasta do arquivo:
 
