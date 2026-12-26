@@ -10,17 +10,18 @@ Programa de modelagem de arquitetura (BIM) em português, para Windows e Linux. 
 
 | Seu computador | Versão | Arquivo | Tamanho |
 |---|---|---|---|
-| **Windows 10 ou 11** (64 bits) | 0.1.4 | [MunninArq-Setup-0.1.4.exe](https://github.com/Leonw47/munnin-arq-download/releases/download/v0.1.4/MunninArq-Setup-0.1.4.exe) | 260 MB |
+| **Windows 10 ou 11** (64 bits) | 0.1.6 | [MunninArq-Setup-0.1.6.exe](https://github.com/Leonw47/munnin-arq-download/releases/download/v0.1.6/MunninArq-Setup-0.1.6.exe) | 263 MB |
 | **Ubuntu, Linux Mint ou Debian** (64 bits) | 0.1.3 | [MunninArq-0.1.3.deb](https://github.com/Leonw47/munnin-arq-download/releases/download/v0.1.3/MunninArq-0.1.3.deb) | 239 MB |
 | **Outros Linux** (64 bits) | 0.1.3 | [MunninArq-0.1.3.AppImage](https://github.com/Leonw47/munnin-arq-download/releases/download/v0.1.3/MunninArq-0.1.3.AppImage) | 260 MB |
 
 O programa não pede conta e não envia seus projetos pela internet. Por enquanto, as novidades saem só para Windows.
 
-**Novo na 0.1.4 (Windows):**
+**Novo no Windows desde a 0.1.4:**
 
-- Barra de carregamento: a vista realista e os projetos grandes em 3D só aparecem quando estão prontos para mexer.
-- Modo econômico automático em computadores com até 16 GB de memória. Dá para mudar em Gerenciar › Opções.
-- Nomes, painéis e ordem dos botões seguem o Revit em português.
+- Tela inicial com modelos de projeto, recentes e importação, e menu Arquivo como no Revit.
+- Abre arquivos do SketchUp (`.skp`) e, em parte, do Revit (`.rvt`), sem precisar desses programas.
+- Abre outros modelos 3D, com texturas, e salva em DAE, GLB, OBJ e STL.
+- Biblioteca com fotos e busca: 161 peças. O que você importa também fica guardado nela.
 
 Para atualizar, instale por cima da versão antiga.
 
@@ -42,18 +43,34 @@ sudo apt install ./MunninArq-0.1.3.deb
 - Plantas, cortes, fachadas, cotas, quadro de áreas e folhas prontas para imprimir na escala certa.
 - Vista realista que você edita enquanto anda pela casa, com sol, móveis e jardim, e foto realista.
 - Projetos do Revit e do Archicad exportados em IFC: paredes, portas, janelas e pisos entram editáveis.
+- Arquivos do SketchUp e modelos 3D, como projeto inteiro ou como peça para colocar.
+
+![Tela inicial](imagens/inicio.jpg)
 
 ![Planta da casa de exemplo no programa](imagens/planta.jpg)
 
 ![Vista realista ao vivo](imagens/vista-realista.jpg)
+
+![Biblioteca de componentes](imagens/biblioteca.jpg)
+
+## Formatos no Windows (0.1.6)
 
 | Formato | Abre | Salva |
 |---|---|---|
 | `.marq` (próprio) | sim | sim |
 | IFC 2x3 e IFC 4 | sim | sim |
 | DXF | sim, como fundo | sim |
-| `.rvt` (Revit) | só dados e prévia; para trabalhar nele, exporte em IFC | não |
-| PDF, SVG, PNG, CSV, GLB, OBJ, STL | não | sim |
+| `.rvt` (Revit) | em parte, em teste | não |
+| `.skp` (SketchUp) | sim, em teste | não; salve em `.dae` |
+| DAE, GLB, OBJ, STL | sim | sim |
+| KMZ, GLTF, FBX, 3DS, PLY | sim | não |
+| PDF, SVG, PNG, CSV | não | sim |
+
+**Sobre o `.rvt`:** costumam vir paredes, pisos e ambientes; portas e janelas, só em alguns arquivos. Móveis, telhados, escadas, cotas e folhas costumam faltar. O teste foi feito com arquivos do Revit 2026 e 2027. Para trazer o projeto completo, exporte em IFC pelo Revit e abra o IFC aqui.
+
+**Sobre o `.skp`:** vem como geometria, com grupos, componentes, cores e texturas. Até agora, só testamos com arquivos criados por nós, ainda não com um salvo pelo SketchUp. Se o seu sair diferente, conte em [Issues](https://github.com/Leonw47/munnin-arq-download/issues).
+
+A versão para Linux (0.1.3) abre `.marq`, IFC e DXF.
 
 ## O que ainda falta
 
@@ -68,4 +85,4 @@ Conte em [Issues](https://github.com/Leonw47/munnin-arq-download/issues), dizend
 
 Você pode baixar e usar de graça durante o período de testes, e os projetos que fizer são seus. A licença definitiva ainda será definida. As bibliotecas e os modelos de terceiros seguem as próprias licenças, que acompanham o programa.
 
-Revit é marca da Autodesk, e Archicad é marca da Graphisoft. O Munnin Arq não tem vínculo com essas empresas.
+Revit é marca da Autodesk, SketchUp é marca da Trimble, e Archicad é marca da Graphisoft. O Munnin Arq não tem vínculo com essas empresas.
