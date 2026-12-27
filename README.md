@@ -10,18 +10,23 @@ Programa de modelagem de arquitetura (BIM) em português, para Windows e Linux. 
 
 | Seu computador | Versão | Arquivo | Tamanho |
 |---|---|---|---|
-| **Windows 10 ou 11** (64 bits) | 0.1.6 | [MunninArq-Setup-0.1.6.exe](https://github.com/Leonw47/munnin-arq-download/releases/download/v0.1.6/MunninArq-Setup-0.1.6.exe) | 263 MB |
+| **Windows 10 ou 11** (64 bits) | 0.1.7 | [MunninArq-Setup-0.1.7.exe](https://github.com/Leonw47/munnin-arq-download/releases/download/v0.1.7/MunninArq-Setup-0.1.7.exe) | 263 MB |
 | **Ubuntu, Linux Mint ou Debian** (64 bits) | 0.1.3 | [MunninArq-0.1.3.deb](https://github.com/Leonw47/munnin-arq-download/releases/download/v0.1.3/MunninArq-0.1.3.deb) | 239 MB |
 | **Outros Linux** (64 bits) | 0.1.3 | [MunninArq-0.1.3.AppImage](https://github.com/Leonw47/munnin-arq-download/releases/download/v0.1.3/MunninArq-0.1.3.AppImage) | 260 MB |
 
 O programa não pede conta e não envia seus projetos pela internet. Por enquanto, as novidades saem só para Windows.
 
-**Novo no Windows desde a 0.1.4:**
+**Novo na 0.1.7 (Windows):**
 
-- Tela inicial com modelos de projeto, recentes e importação, e menu Arquivo como no Revit.
-- Abre arquivos do SketchUp (`.skp`) e, em parte, do Revit (`.rvt`), sem precisar desses programas.
-- Abre outros modelos 3D, com texturas, e salva em DAE, GLB, OBJ e STL.
-- Biblioteca com fotos e busca: 161 peças. O que você importa também fica guardado nela.
+- Guia na primeira abertura, que dá para pular, explicação em cada botão e ajuda com busca (F1).
+- Atalhos do Revit na planta e no 3D: WA, DR, WN, MV, CO, AL, TR e outros, além de Ctrl, Shift, Tab e Espaço.
+- Mover, copiar, rotacionar, alinhar, aparar, matriz e parede com quase todas as opções do Revit e a mesma ordem de cliques.
+- O projeto reabre nas mesmas vistas, e as versões anteriores ficam guardadas ao lado do arquivo.
+- O que você exporta em IFC volta editável e com os mesmos valores. Cotas, textos, vistas e folhas não vão no IFC.
+- Biblioteca com 295 peças, entre elas de igreja, academia, loja, saúde e área externa.
+- Extensões próprias. Plug-ins feitos para o Revit ou o SketchUp não funcionam aqui.
+
+No 3D, arrastar com o botão esquerdo agora seleciona, como no Revit. Para girar, use Shift e a roda, o cubo ou o botão direito. O jeito antigo continua em Gerenciar › Opções.
 
 Para atualizar, instale por cima da versão antiga.
 
@@ -45,15 +50,15 @@ sudo apt install ./MunninArq-0.1.3.deb
 - Projetos do Revit e do Archicad exportados em IFC: paredes, portas, janelas e pisos entram editáveis.
 - Arquivos do SketchUp e modelos 3D, como projeto inteiro ou como peça para colocar.
 
-![Tela inicial](imagens/inicio.jpg)
+![Boas-vindas, com os passeios guiados](imagens/inicio.jpg)
 
 ![Planta da casa de exemplo no programa](imagens/planta.jpg)
 
 ![Vista realista ao vivo](imagens/vista-realista.jpg)
 
-![Biblioteca de componentes](imagens/biblioteca.jpg)
+![Biblioteca de componentes, com peças de área externa](imagens/biblioteca.jpg)
 
-## Formatos no Windows (0.1.6)
+## Formatos no Windows (0.1.7)
 
 | Formato | Abre | Salva |
 |---|---|---|
